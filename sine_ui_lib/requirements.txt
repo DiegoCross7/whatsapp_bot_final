@@ -1,0 +1,13 @@
+# Dependencias principales
+playwright>=1.54.0
+
+# Dependencias del sistema (se instalan automáticamente con playwright install)
+# - chromium
+# - firefox  
+# - webkit
+
+# Para desarrollo (opcional)
+# pdm>=2.0.0
+# pytest>=7.0.0
+# black>=22.0.0
+# flake8>=4.0.0

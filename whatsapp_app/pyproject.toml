@@ -1,0 +1,17 @@
+[project]
+name = "whatsapp_app"
+version = "0.1.0"
+description = "Default template for PDM package"
+authors = [
+    {name = "Diego Gabriel Centeno Falcon", email = "diegogabrielcentenofalcon7@gmail.com"},
+]
+requires-python = "==3.13.*"
+readme = "README.md"
+license = {text = "MIT"}
+
+[tool.pdm]
+distribution = false
+
+[tool.pdm.dependencies]
+sine-ui-lib = { git = "https://github.com/DiegoCross7/sine_ui_lib.git", rev = "v0.1.2" }
+playwright = ">=1.54.0"
